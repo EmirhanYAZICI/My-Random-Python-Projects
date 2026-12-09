@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "count": 4,
+  "contacts": [
+    {
+      "contact_id": "a1b2c3d4",
+      "name": "Alice Carter",
+      "phone": "+14155550142",
+      "address": "742 Evergreen Terrace, Springfield",
+      "email": "alice.carter@example.com",
+      "category": "personal",
+      "notes": "College friend",
+      "favorite": true,
+      "created_at": "2026-12-09T00:00:00+00:00",
+      "updated_at": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "contact_id": "b2c3d4e5",
+      "name": "Marcus Vance",
+      "phone": "+12125550198",
+      "address": "350 Fifth Avenue, New York",
+      "email": "marcus.vance@acme.io",
+      "category": "work",
+      "notes": "Backend tech lead",
+      "favorite": true,
+      "created_at": "2026-12-09T00:00:00+00:00",
+      "updated_at": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "contact_id": "c3d4e5f6",
+      "name": "Elena Rostova",
+      "phone": "+442079460958",
+      "address": "221B Baker Street, London",
+      "email": "elena.rostova@example.org",
+      "category": "work",
+      "notes": "Design consultant",
+      "favorite": false,
+      "created_at": "2026-12-09T00:00:00+00:00",
+      "updated_at": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "contact_id": "d4e5f6a7",
+      "name": "City Emergency Dispatch",
+      "phone": "+18005550911",
+      "address": "100 Civic Center Plaza",
+      "email": "dispatch@city.gov",
+      "category": "emergency",
+      "notes": "24/7 municipal hotline",
+      "favorite": true,
+      "created_at": "2026-12-09T00:00:00+00:00",
+      "updated_at": "2026-12-09T00:00:00+00:00"
+    }
+  ]
+}
