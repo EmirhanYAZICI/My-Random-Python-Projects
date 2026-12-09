@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "english-phone-directory"
+version = "2.0.0"
+description = "Interactive and command-line English phone directory application written in pure Python."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Emirhan Yazici", email = "emirhanyzc3429@gmail.com" },
+]
+keywords = ["python", "cli", "phone-directory", "contacts", "json", "csv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+phonedirectory = "phone_directory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phone_directory*"]
