@@ -1,0 +1,7 @@
+name,phone,address,email,category,favorite,notes
+Alice Carter,+14155550142,742 Evergreen Terrace Springfield,alice.carter@example.com,personal,true,College friend
+Marcus Vance,+12125550198,350 Fifth Avenue New York,marcus.vance@acme.io,work,true,Backend tech lead
+Elena Rostova,+442079460958,221B Baker Street London,elena.rostova@example.org,work,false,Design consultant
+David Kim,+13105550174,10800 Pico Blvd Los Angeles,david.kim@example.net,family,true,Cousin in California
+City Emergency Dispatch,+18005550911,100 Civic Center Plaza,dispatch@city.gov,emergency,true,24/7 municipal hotline
+Liam O'Connor,+35315550123,14 O'Connell Street Dublin,liam.oconnor@example.ie,other,false,Met at PyCon
